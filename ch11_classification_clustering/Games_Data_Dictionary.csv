@@ -1,0 +1,18 @@
+﻿column,role,definition,caution
+game_id,identifier,Unique stable identifier,Not a KNN feature
+game,metadata,Game or specifically named edition,Not a KNN feature
+play_unit,metadata,Activity represented by the time and player estimates,Games and rounds differ; read before comparing
+format_label,target,One of Card; Board/Tabletop; Traditional/Party; Digital,Subjective classification; never use as a KNN feature
+play_style_label,target,One primary style from seven possible styles,Interpretive teaching label; overlapping styles are common
+typical_minutes,numeric feature candidate,Estimated minutes for specified play unit,Raw minutes; not standardized
+min_players,numeric feature candidate,Smallest typical number participating in selected mode,Not a universal rule for every edition or setting
+max_players,numeric feature candidate,Largest typical group in selected mode,For digital team games count all match players; no 100-player lobby when describing solo queue
+chance_0_4,numeric feature candidate,0=no random element; 4=randomness dominates typical outcomes,"Editorial teaching estimate, not published rating"
+hidden_information_0_4,numeric feature candidate,0=important information shared; 4=secrecy/private information central,Editorial teaching estimate
+language_0_4,numeric feature candidate,0=words not needed; 4=words/verbal expression central to play,Editorial teaching estimate
+cooperation_0_4,numeric feature candidate,0=no shared objective; 4=all participants share a goal,0 also applies to solo games; teams versus teams may be rated 3
+speed_dexterity_0_4,numeric feature candidate,0=no reaction/timing/precision demand; 4=central to playing,Includes physical and digital reactions; editorial estimate
+rules_complexity_0_4,numeric feature candidate,0=rules learned almost immediately; 4=many interacting rules to learn,Not strategic depth; Chess has deep strategy but accessible basic rules
+casual_conversation_0_4,numeric feature candidate,0=unrelated conversation disrupts play; 4=easy to socialize while playing,Distinct from in-game communication; editorial estimate
+notes,metadata,"Qualifications, mode assumptions, or contested decisions",Keep out of KNN
+source_url,provenance,Link for selected externally checked examples,Blank means not individually researched; all scores remain teaching estimates
